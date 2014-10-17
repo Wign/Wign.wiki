@@ -1,6 +1,6 @@
 - [[Home|]]
 - [[The Project|The-project]]
-- [[Setting up|The-project]]
+- [[Setting up|Setup]]
   - [[Security Groups|Setup#security-groups]]
   - [[Updates|Setup#update]]
   - [[LAMP|Setup#lamp-web-server-apache-with-php-and-mysql]]
