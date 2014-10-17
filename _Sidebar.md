@@ -3,7 +3,7 @@
 - [[Setting up|Setup]]
   - [[Security Groups|Setup#security-groups]]
   - [[Updates|Setup#update]]
-  - [[LAMP|Setup#lamp-web-server-apache-with-php-and-mysql]]
+  - [[LAMP|Setup#lamp]]
   - [[Git|Setup#git]]
   - [[Red5|Setup#red5-media-server]]
     - [[Dependencies|Setup#install-the-dependencies]]
