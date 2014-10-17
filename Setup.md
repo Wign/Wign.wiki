@@ -191,5 +191,5 @@ Now Red5 is accessible in http://IP-ADRESS:5080
 Source: http://docs.aws.amazon.com/Route53/latest/DeveloperGuide/creating-migrating.html
 
 # Considerations
-Alternative FMS than Red5 (which is hard to install and use)
-https://github.com/arut/nginx-rtmp-module
+Alternative FMS than Red5 (which is hard to install and use) https://github.com/arut/nginx-rtmp-module
+*BTW, maybe too hard to have 2 HTTP servers side-to-side?*
