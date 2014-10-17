@@ -21,6 +21,8 @@ Source: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
 
 `$ sudo yum install php55 (or later if it supports it)` - *It finds the dependencies self*
 
+`$ sudo chown -R ec2-user /var/www/html` - *Gives the ec2-user ownship on html - makes ftps access easier*
+
 # Git
 > We use Git to pull from Github.com
 
