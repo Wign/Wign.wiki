@@ -10,7 +10,8 @@ Ports needed for Red5: 1935, 1936, 5080, 8088
 
 `$ sudo yum update -y`
 
-# LAMP web server (Apache, with PHP and mySQL)
+# LAMP
+> Apache web server, with PHP and mySQL
 Source: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
 
 *Remember to update the php before adding www group and alter the permissions. It installs 5.3 by default.*
