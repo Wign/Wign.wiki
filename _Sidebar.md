@@ -1,4 +1,4 @@
-- [[Home|wiki]]
+- [[Home|]]
 - [[The Project|The-project]]
 - [[Setting up|The-project]]
   - [[Security Groups|Setup#security-groups]]
