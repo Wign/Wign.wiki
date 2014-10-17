@@ -1,19 +1,16 @@
-# Instance
-Amazon EC2, Amazon AMI OS (Free Tier)
-
-## Security Groups
+# Security Groups
 > To accepting inbound HTTP and HTTPS trafics from whole IP range (default)
 
 http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-network-security.html#adding-security-group-rule
 
 Ports needed for Red5: 1935, 1936, 5080, 8088
 
-## Update
+# Update
 > Updates the instance with the newest updates
 
 `$ sudo yum update -y`
 
-## LAMP web server (Apache, with PHP and mySQL)
+# LAMP web server (Apache, with PHP and mySQL)
 Source: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
 
 *Remember to update the php before adding www group and alter the permissions. It installs 5.3 by default.*
@@ -22,33 +19,33 @@ Source: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
 
 `$ sudo yum install php55 (or later if it supports it)` - *It finds the dependencies self*
 
-## Git
+# Git
 > We use Git to pull from Github.com
 
 `$ sudo yum install git-core` - *Installs git*
 
-### Generate a ssh-key for root user
+## Generate a ssh-key for root user
 `$ sudo ssh-keygen -t rsa` -> *Chose "no passphrase"*
 
 `$ sudo cat /root/.ssh/id_rsa.pub` -> *Add the key as a "deploy key" at https://github.com/you/myapp/admin*
 
-### Get the repo
+## Get the repo
 `$ cd /var/www/`
 
 `$ sudo git clone git@github.com:yourUsername/yourApp.git html`
 
-### To pull the repo
+## To pull the repo
 `$ cd /var/www/html`
 
 `$ sudo git pull`
 
-## Red5 Media server   
-### Install the dependencies
+# Red5 Media server   
+## Install the dependencies
 `$ sudo yum groupinstall "Java Development"`
 
 `$ sudo yum install subversion`
 
-### Get Apache Maven
+## Get Apache Maven
 Get the link to latest Binary Maven in http://maven.apache.org/download.cgi as tar or zip
 
 `$ sudo -s` logs in as root user
@@ -71,7 +68,7 @@ Get the link to latest Binary Maven in http://maven.apache.org/download.cgi as t
 
 `$ mvn --version` - *to verify that it is correctly installed*
 
-### Build Red5
+## Build Red5
 
 `$ cd ~`
 
@@ -100,7 +97,7 @@ Now there's a tar-gz in ~/red5/target - let's unpack it, move it, and use it as 
 If everything is ok then you will see something like this: 
 `[INFO] [Launcher:/installer] org.red5.server.service.Installer - Installer service created`
 
-### Create a init script for red5
+## Create a init script for red5
 
 `nano -w /etc/init.d/red5` - *And paste the following code inside the text editor, save and quit it*
 
@@ -170,7 +167,7 @@ Activate init script:
 
 `$ ps aux | grep red5` - *Checks if Red5 runs*
 
-### Install demos
+## Install demos
 
 `$ cd /usr/local/red5/webapps/root`
 
@@ -178,19 +175,19 @@ Activate init script:
 
 `$ sudo svn checkout http://red5.googlecode.com/svn/flash/trunk/deploy/ demos`
 
-### Red5
+## Red5
 Now Red5 is accessible in http://IP-ADRESS:5080
 - Red5 plugin installer can be found in http://IP-ADRESS:5080/installer
 - Red5 demos can be found in http://IP-ADRESS:5080/demos
 
-### Sources:
+## Sources
 * https://github.com/Red5/red5-server
 * https://code.google.com/p/red5/wiki/Help
 * http://djlab.com/2010/03/installing-red5-server-on-centos/
 
-## Later: Creating a domain and route it to the server
+# Later
 Source: http://docs.aws.amazon.com/Route53/latest/DeveloperGuide/creating-migrating.html
 
-## Considerations
+# Considerations
 Alternative FMS than Red5 (which is hard to install and use)
 https://github.com/arut/nginx-rtmp-module
