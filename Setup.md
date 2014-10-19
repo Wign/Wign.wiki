@@ -55,6 +55,8 @@ Source: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
 * Must find a way to communicate php/js ~ actionscript to have database updated correctly
 * It's just stupid!
 
+If you absolute want to read how to install Red5 in a Amazon AMI instance... [[here u go|Red5]]...
+
 # Webcam recording
 > Uses a third-part to handle recording, uploading and encoding.
 
