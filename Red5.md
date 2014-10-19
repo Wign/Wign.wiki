@@ -1,4 +1,4 @@
-# ~~Red5 Media server~~~
+# ~~Red5 Media server~~
 > Forget it! I have dropped Red5 as the choice of the project to record and upload webcam to the server. The reasons can be found [[here|Setup#reasons]]. But I still kept the guide, as someone still want to use Red5. It works as of **19. October 2014**.
 
 ## Install the dependencies
