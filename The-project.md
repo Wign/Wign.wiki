@@ -3,8 +3,11 @@ The project will (currently) be run in Amazon EC2 in a Amazon AMI (Free Tier) in
 * PHP 5.4
 * MySQL 5.5
 * Java
-* Red5 Media Server
-* FFMPEG to convert videos to web-friendly formats
+* ~~Red5 Media Server~~
+* ~~FFMPEG to convert videos to web-friendly formats~~
+
+We will use external recording and encoding using:
+* [*\<camera\> tag*](https://cameratag.com/)
 
 # Requirements / functionality of Wign:
 * < IE9 - I will focus to support HTML5 <video>` elements and later on (None flash videos!)
