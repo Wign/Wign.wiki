@@ -5,6 +5,32 @@ http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-network-security.html#a
 
 Ports needed for Red5: 1935, 1936, 5080, 8088
 
+# SSH access
+> To enable SSH access to the server
+
+`$ chmod 400 my-key-pair.cer` - Make sure your private key file isn't publicly viewable
+
+`$ ssh -i my-key-pair.cer ec2-user@[DNS/IP to host]`
+
+Or you can use ssh config to simplify your life:
+
+`$ nano ~/.ssh/config`
+
+And write the text on (Without comments):
+```
+Host dev
+    HostName dev.example.com // IP or DNS
+    Port 22000 // Port to the ssh - I didn't use that
+    User ec2-user // Default Amazon AMI user
+    IdentityFile /Users/Someone/Documents/my-key-pair.cer</p>
+Host github.com
+    IdentityFile ~/.ssh/github.key
+```
+
+Then you can use:
+
+`$ ssh dev` - to ssh into "dev" host.
+
 # Update
 > Updates the instance with the newest updates
 
