@@ -1,0 +1,1 @@
+http://www.smashingmagazine.com/2013/08/02/other-interface-atomic-design-sass/
