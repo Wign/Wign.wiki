@@ -6,7 +6,9 @@ http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-network-security.html#a
 Ports needed for Red5: 1935, 1936, 5080, 8088
 
 # SSH access
-> To enable SSH access to the server
+> To enable SSH access to the server (Linux/Mac)
+
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html
 
 `$ chmod 400 my-key-pair.cer` - Make sure your private key file isn't publicly viewable
 
