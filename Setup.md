@@ -42,12 +42,38 @@ Then you can use:
 > Apache web server, with PHP and mySQL
 
 Source: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
+Source: https://gist.github.com/sl-digital/9838411
 
-*Remember to update the php before adding www group and alter the permissions. It installs 5.3 by default.*
+## Installing LAMP
+> Amazon AMI have PHP5.3 by default. Must alter it to install PHP5.5 and more
+```
+$ sudo yum install httpd24 php55 php55-common php55-mysqlnd php55-gd php55-mbstring php55-mcrypt php55-pecl-apc php55-devel
+$ sudo service httpd start // Start web server
+$ sudo chkconfig httpd on
+$ chkconfig --list httpd
+Check it: 0:fra	1:fra	2:til	3:til	4:til	5:til	6:fra
+```
 
-`$ sudo yum remove httpd* php*`
+## Modifing php.ini
+```
+$ sudo nano /etc/php.ini
+error_log = /var/log/php-error.log
+date.timezone = "America/Chicago"
+$ sudo service httpd restart
+```
 
-`$ sudo yum install php55 (or later if it supports it)` - *It finds the dependencies self*
+## Install mySQL
+> Find the link to mysql yum distro: http://dev.mysql.com/downloads/repo/yum/
+
+```
+$ sudo yum localinstall http://dev.mysql.com/get/mysql-community-release-el6-5.noarch.rpm
+$ sudo yum install mysql-community-server
+$ sudo service mysqld start
+$ sudo /usr/bin/mysql_secure_installation // Set root pwd and say yes to all
+$ sudo chkconfig mysqld on // Start mySQL in startup
+$ chkconfig --list mysqld
+Check it: 0:fra	1:fra	2:til	3:til	4:til	5:til	6:fra
+```
 
 `$ sudo chown -R ec2-user /var/www/html` - *Gives the ec2-user ownship on html - makes ftps access easier*
 
