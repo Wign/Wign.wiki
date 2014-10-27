@@ -1,1 +1,2 @@
-http://www.smashingmagazine.com/2013/08/02/other-interface-atomic-design-sass/
+http://robinrendle.com/essays/the-other-interface/
+https://github.com/necolas/idiomatic-css/tree/master/translations/da-DK
