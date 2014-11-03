@@ -47,7 +47,7 @@ Source: https://gist.github.com/sl-digital/9838411
 ## Installing LAMP
 > Amazon AMI have PHP5.3 by default. Must alter it to install PHP5.5 and more
 ```
-$ sudo yum install httpd24 php55 php55-common php55-mysqlnd php55-gd php55-mbstring php55-mcrypt php55-pecl-apc php55-devel
+$ sudo yum install httpd24 php55 php55-common php55-pdo php55-mysqlnd php55-gd php55-mbstring php55-mcrypt php55-pecl-apc php55-devel
 $ sudo service httpd start // Start web server
 $ sudo chkconfig httpd on
 $ chkconfig --list httpd
